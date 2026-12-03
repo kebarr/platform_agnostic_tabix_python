@@ -3,7 +3,7 @@ import random
 import pytest
 from Bio import bgzf  # type: ignore
 
-from malariagen_data.tabix import TabixIndexer, index_vcf
+from tabix import TabixIndexer, index_vcf
 
 # htslib is only used here as a reference reader for the index we write.
 pysam = pytest.importorskip("pysam")
